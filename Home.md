@@ -17,25 +17,40 @@ Para que el sistema funcione, necesitas la estructura de tablas correcta. He pre
 2.  Haz clic en el botón **"Hacer una copia"**.
 3.  Ya tienes tu hoja lista con las pestañas `horario` y `Diario` configuradas.
 
-### 2. Activar el Motor (Apps Script)
-Al copiar la hoja, el código ya viene incluido, pero necesitas activarlo para tu cuenta:
-1. En tu hoja, ve a **Extensiones > Apps Script**.
-2. Verás que los archivos `Código.gs` e `Index.html` ya están allí. No toques nada.
+### 2. Configurar tu Horario (Muy importante) 📅
 
-### 3. Autorización de Permisos ⚠️
-Es fundamental para que el sistema pueda crear archivos en tu Google Drive:
-1.  En el editor de script, selecciona la función `crearDocumentoDia` en la barra superior.
-2.  Pulsa el botón **▶️ Ejecutar**.
-3.  Te saldrá un aviso de "Autorización necesaria". Pulsa en **Revisar permisos**.
-4.  Elige tu cuenta de Google.
-5.  **Importante:** Verás un aviso de "Google no ha verificado esta aplicación". Pulsa en **Configuración avanzada** y luego abajo donde dice **Ir a Proyecto (no seguro)**.
-6.  Pulsa **Permitir**.
+<p align="center">
+  <img src="https://github.com/aosucas499/snaPlan/blob/main/pictures/Captura%20de%20pantalla%20de%202026-04-13%2023-51-40.png?raw=true" width="450" alt="Configuración de Horario">
+</p>
 
-### 4. Publicar la Aplicación
-1.  Pulsa el botón azul **Implementar > Nueva implementación**.
-2.  En el engranaje de "Tipo", elige **Aplicación Web**.
-3.  Configura:
+Para que las clases aparezcan en tu móvil, debes rellenar la pestaña **`horario`** de la siguiente forma:
+* **Columna A (Horas):** Escribe los tramos horarios (ej: `08:00`, `09:00`). Es vital que uses el formato `HH:mm`.
+* **Columnas B a F:** Corresponden a Lunes, Martes, Miércoles, Jueves y Viernes.
+* Escribe el **Nombre del Grupo o Asignatura** en la celda donde coincidan la hora y el día.
+
+### 3. Publicar tu Aplicación 📱
+1.  En el menú superior de tu hoja, ve a **Extensiones > Apps Script**.
+2.  Pulsa el botón azul **Implementar > Nueva implementación**.
+3.  Selecciona el tipo **Aplicación Web**.
+4.  Configura estos dos puntos:
     * **Ejecutar como:** Tu cuenta.
-    * **Quién tiene acceso:** Solo yo.
-4.  Pulsa **Implementar** y copia la **URL de la aplicación web**. ¡Esa es la dirección que debes usar en tu móvil o PC!
+    * **Quién tiene acceso:** Solo yo (esto garantiza que tus datos sean privados).
+5.  Pulsa **Implementar**.
 
+### 4. Autorización Final (Solo la primera vez) ⚠️
+Al abrir el enlace que te ha dado Google, verás una pantalla de aviso:
+1.  Pulsa en **Revisar permisos** y elige tu cuenta.
+2.  Si ves el aviso "Google no ha verificado esta aplicación", pulsa en **Configuración avanzada** (abajo a la izquierda).
+3.  Haz clic en **Ir a SnaPlan / Proyecto (no seguro)** y pulsa **Permitir**.
+4.  **¡Listo!** Tu programador ya está operativo.
+
+---
+
+## ✨ Funcionalidades Clave
+* 📱 **Interfaz Adaptada**: Diseñada para usarse cómodamente desde el móvil en el aula.
+* 📝 **Diario de Clase**: Guarda actividades y recursos para cada sesión.
+* 📄 **Generador de Docs**: Crea un documento de Google Docs con la programación del día automáticamente para compartir con jefatura.
+* 🟢 **WhatsApp**: Envía el resumen de la sesión a quien necesites con un botón.
+
+---
+*Desarrollado para simplificar la burocracia docente.* 🚀
