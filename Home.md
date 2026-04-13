@@ -31,18 +31,16 @@ Para que las clases aparezcan en tu móvil, debes rellenar la pestaña **`horari
 ### 3. Publicar tu Aplicación 📱
 1.  En el menú superior de tu hoja, ve a **Extensiones > Apps Script**.
 2.  Pulsa el botón azul **Implementar > Nueva implementación**.
-3.  Selecciona el tipo **Aplicación Web**.
-4.  Configura estos dos puntos:
-    * **Ejecutar como:** Tu cuenta.
+3.  Configura estos dos puntos:
+    * **Ejecutar como:** "YO" (Tu cuenta de correo).
     * **Quién tiene acceso:** Solo yo (esto garantiza que tus datos sean privados).
-5.  Pulsa **Implementar**.
+4.  Pulsa **Implementar**.
 
 ### 4. Autorización Final (Solo la primera vez) ⚠️
 Al abrir el enlace que te ha dado Google, verás una pantalla de aviso:
-1.  Pulsa en **Revisar permisos** y elige tu cuenta.
-2.  Si ves el aviso "Google no ha verificado esta aplicación", pulsa en **Configuración avanzada** (abajo a la izquierda).
-3.  Haz clic en **Ir a SnaPlan / Proyecto (no seguro)** y pulsa **Permitir**.
-4.  **¡Listo!** Tu programador ya está operativo.
+1. Un mensaje dirá: "La aplicación web requiere que autorices el acceso a tus datos.", pulsa en "Autorizar acceso".
+2. Selecciona todos los permisos, para que la webapp  pueda escribir en una hoja de cálculo en tu Drive y cree documentos de texto para compartir desde tu Drive.
+4. Saldrá un mensaje "La implementación se ha realizado correctamente". Busca el enlace y ábrelo, esta es la webapp, guárdate el enlace en tus favoritos del navegador y úsalo cada día.
 
 ---
 
