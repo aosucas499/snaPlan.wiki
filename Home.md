@@ -54,7 +54,8 @@ Al abrir el enlace que te ha dado Google, verás una pantalla de aviso:
   <img src="https://github.com/aosucas499/snaPlan/blob/main/pictures/Captura de pantalla de 2026-04-14 00-42-52.png?raw=true" width="600" alt="horario">
 </p>
 
-3. Saldrá un mensaje "La implementación se ha realizado correctamente". Busca el enlace y ábrelo, esta es la webapp, guárdate el enlace en tus favoritos del navegador y úsalo cada día.
+### 5. ¡Ya está lista!
+Saldrá un mensaje "La implementación se ha realizado correctamente". Busca el enlace y ábrelo, esta es la webapp, guárdate el enlace en tus favoritos del navegador y úsalo cada día. (Tutorial añadir enlace web como acceso directo en el móvil Android)
 
 
 <p align="center">
