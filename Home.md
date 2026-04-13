@@ -55,7 +55,7 @@ Al abrir el enlace que te ha dado Google, verás una pantalla de aviso:
 </p>
 
 ### 5. ¡Ya está lista!
-Saldrá un mensaje "La implementación se ha realizado correctamente". Busca el enlace y ábrelo, esta es la webapp, guárdate el enlace en tus favoritos del navegador y úsalo cada día. [Tutorial añadir enlace web como acceso directo en el móvil Android](https://github.com/aosucas499/snaPlan/wiki/Acceso-directo-de-URL-%E2%80%90-Android)
+Saldrá un mensaje "La implementación se ha realizado correctamente". Busca el enlace y ábrelo, esta es la webapp, guárdate el enlace en tus favoritos del navegador o [usa este tutorial para añadir enlaces web como acceso directo en el móvil Android](https://github.com/aosucas499/snaPlan/wiki/Acceso-directo-de-URL-%E2%80%90-Android) y úsalo cada día. [
 
 
 <p align="center">
