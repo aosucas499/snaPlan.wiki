@@ -17,7 +17,7 @@ Para que el sistema funcione, necesitas la estructura de tablas correcta. He pre
 2.  Haz clic en el botón **"Hacer una copia"**.
 3.  Ya tienes tu hoja lista con las pestañas `horario` y `Diario` configuradas.
 <p align="center">
-  <img src="https://github.com/aosucas499/snaPlan/blob/main/pictures/Captura de pantalla de 2026-04-14 00-35-05.png?raw=true" width="850" alt="Copia">
+  <img src="https://github.com/aosucas499/snaPlan/blob/main/pictures/Captura de pantalla de 2026-04-14 00-35-05.png?raw=true" width="450" alt="Copia">
 </p>
 
 
