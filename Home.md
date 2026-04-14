@@ -69,5 +69,7 @@ Saldrá un mensaje "La implementación se ha realizado correctamente". Busca el 
 * 📄 **Generador de Docs**: Crea un documento de Google Docs con la programación del día automáticamente para compartir con jefatura.
 * 🟢 **WhatsApp**: Envía el resumen de la sesión a quien necesites con un botón.
 
+Recuerda que para verla en el navegador tendrás que estar conectado con tu cuenta de google con la que le diste el permiso.
+
 ---
 *Desarrollado para simplificar la burocracia docente.* 🚀
